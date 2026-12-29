@@ -1,0 +1,47 @@
+[
+  {
+    "name": "core-cisco-01",
+    "host": "192.0.2.1",
+    "role": "core-router",
+    "vendor": "Cisco IOS",
+    "tcp_ports": [22, 179],
+    "latency_warn_ms": 20.0,
+    "loss_warn_pct": 1.0
+  },
+  {
+    "name": "agg-huawei-01",
+    "host": "198.51.100.10",
+    "role": "aggregation-switch",
+    "vendor": "Huawei VRP",
+    "tcp_ports": [22, 443],
+    "latency_warn_ms": 25.0,
+    "loss_warn_pct": 2.0
+  },
+  {
+    "name": "olt-gpon-01",
+    "host": "198.51.100.20",
+    "role": "fttx-olt",
+    "vendor": "Huawei GPON",
+    "tcp_ports": [22, 443],
+    "latency_warn_ms": 30.0,
+    "loss_warn_pct": 2.0
+  },
+  {
+    "name": "edge-mikrotik-01",
+    "host": "203.0.113.1",
+    "role": "edge-bgp",
+    "vendor": "MikroTik RouterOS",
+    "tcp_ports": [22, 179, 8291],
+    "latency_warn_ms": 35.0,
+    "loss_warn_pct": 2.0
+  },
+  {
+    "name": "dns-recursive-01",
+    "host": "203.0.113.53",
+    "role": "dns-server",
+    "vendor": "Linux",
+    "tcp_ports": [22, 53],
+    "latency_warn_ms": 15.0,
+    "loss_warn_pct": 1.0
+  }
+]
